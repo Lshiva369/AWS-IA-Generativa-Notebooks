@@ -1,0 +1,38 @@
+﻿# Entornos virtuales
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+credentials.yml
+credentials.yaml
+*.pem
+*.key
+*.p12
+*.pfx
+
+# AWS
+.aws/
+aws_access_key*
+*.csv
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.log
+*.tmp
